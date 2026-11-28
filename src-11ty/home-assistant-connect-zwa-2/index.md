@@ -18,13 +18,11 @@ actions:
     description: Place the ZWA-2 in the most optimal position and connect it to Home Assistant via Wi-Fi.
     href: /home-assistant-connect-zwa-2/install-portable
     icon: /svgs/chip.svg
-    experimental: true
 
   - title: Use Portable Z-Wave with Power-over-Ethernet
-    description: Place the ZWA-2 in the most optimal position and connect it to Home Assistant via Power-over-Ethernet.
+    description: Connect the ZWA-2 to Home Assistant over Ethernet with Connect AUX-2.
     href: /home-assistant-connect-zwa-2/use-poe
     icon: /svgs/chip.svg
-    experimental: true
 
   - title: Install Z-Wave controller firmware
     section_header: Z-Wave firmware
