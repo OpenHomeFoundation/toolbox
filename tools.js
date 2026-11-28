@@ -55,11 +55,18 @@ export const tools = [
   },
   {
     slug: 'infrared-proxy',
-    title: 'Infrared Proxy',
+    title: 'Infrared & radio frequency proxy',
     description:
-      'Create a device to allow Home Assistant to control infrared devices.',
+      'Control infrared and radio frequency devices from Home Assistant.',
     image: '/images/infrared-proxy.png',
     url: 'https://esphome.io/projects/index.html?type=irrf',
+  },
+  {
+    slug: 'serial-proxy',
+    title: 'Serial & Modbus proxy',
+    description: 'Connect serial and Modbus devices to Home Assistant.',
+    image: '/images/serial-proxy.png',
+    url: 'https://esphome.io/projects/index.html?type=serial',
   },
   {
     slug: 'improv',
