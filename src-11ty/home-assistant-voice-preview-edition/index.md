@@ -10,7 +10,7 @@ productSubtitle: Local voice control for your smart home
 actions:
   - title: Install firmware
     description: Flash the latest Voice PE firmware
-    href: /home-assistant-voice-preview-edition/install
+    href: https://firmware.nabucasa.com/install/voice-pe/
     icon: /svgs/install.svg
 
   - title: Voice control in Home Assistant

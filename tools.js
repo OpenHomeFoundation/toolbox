@@ -1,5 +1,12 @@
 export const tools = [
   {
+    slug: 'aux-2',
+    title: 'Home Assistant Connect AUX-2',
+    description: 'Connect your audio equipment to Home Assistant.',
+    image: '/images/aux2.webp',
+    url: '/home-assistant-connect-aux-2/',
+  },
+  {
     slug: 'zwa-2',
     title: 'Home Assistant Connect ZWA-2',
     description:
