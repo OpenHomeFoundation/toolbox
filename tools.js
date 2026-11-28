@@ -24,6 +24,13 @@ export const tools = [
     url: '/home-assistant-voice-preview-edition/',
   },
   {
+    slug: 'aux-2',
+    title: 'Home Assistant Connect AUX-2',
+    description: 'Connect your audio equipment to Home Assistant.',
+    image: '/images/aux2.webp',
+    url: '/home-assistant-connect-aux-2/',
+  },
+  {
     slug: 'zbt-1',
     title: 'Home Assistant Connect ZBT-1',
     description:

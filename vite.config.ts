@@ -69,6 +69,10 @@ export default defineConfig({
       input: {
         main: resolve(__dirname, 'dist/index.html'),
         notFound: resolve(__dirname, 'dist/404.html'),
+        homeAssistantConnectAux2: resolve(
+          __dirname,
+          'dist/home-assistant-connect-aux-2/index.html'
+        ),
         homeAssistantVoicePreviewEdition: resolve(
           __dirname,
           'dist/home-assistant-voice-preview-edition/index.html'
